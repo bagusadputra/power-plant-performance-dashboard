@@ -1,0 +1,169 @@
+Month,Product,Cost_Component,USD,Exchange_Rate_Rp_per_USD
+2025-01-01,Clean Water,Raw Water,1961.29,14867
+2025-02-01,Clean Water,Raw Water,1896.46,14961
+2025-03-01,Clean Water,Raw Water,1938.03,14975
+2025-04-01,Clean Water,Raw Water,2258.09,14954
+2025-05-01,Clean Water,Raw Water,2195.07,14869
+2025-06-01,Clean Water,Raw Water,2338.69,14987
+2025-07-01,Clean Water,Raw Water,2590.13,15061
+2025-08-01,Clean Water,Raw Water,1976.55,15053
+2025-09-01,Clean Water,Raw Water,2366.17,14886
+2025-10-01,Clean Water,Raw Water,2177.06,15071
+2025-11-01,Clean Water,Raw Water,2195.13,15127
+2025-12-01,Clean Water,Raw Water,2095.66,14868
+2025-01-01,Clean Water,Chemicals,9277.75,14867
+2025-02-01,Clean Water,Chemicals,8076.76,14961
+2025-03-01,Clean Water,Chemicals,8154.61,14975
+2025-04-01,Clean Water,Chemicals,9481.14,14954
+2025-05-01,Clean Water,Chemicals,9038.4,14869
+2025-06-01,Clean Water,Chemicals,7978.72,14987
+2025-07-01,Clean Water,Chemicals,9545.91,15061
+2025-08-01,Clean Water,Chemicals,7201.27,15053
+2025-09-01,Clean Water,Chemicals,8401.07,14886
+2025-10-01,Clean Water,Chemicals,8927.86,15071
+2025-11-01,Clean Water,Chemicals,8132.35,15127
+2025-12-01,Clean Water,Chemicals,10063.34,14868
+2025-01-01,Clean Water,Electricity,211.16,14867
+2025-02-01,Clean Water,Electricity,200.8,14961
+2025-03-01,Clean Water,Electricity,201.1,14975
+2025-04-01,Clean Water,Electricity,217.47,14954
+2025-05-01,Clean Water,Electricity,206.77,14869
+2025-06-01,Clean Water,Electricity,233.64,14987
+2025-07-01,Clean Water,Electricity,241.91,15061
+2025-08-01,Clean Water,Electricity,208.77,15053
+2025-09-01,Clean Water,Electricity,242.76,14886
+2025-10-01,Clean Water,Electricity,225.0,15071
+2025-11-01,Clean Water,Electricity,214.82,15127
+2025-12-01,Clean Water,Electricity,203.52,14868
+2025-01-01,Clean Water,Manpower,8415.84,14867
+2025-02-01,Clean Water,Manpower,8062.89,14961
+2025-03-01,Clean Water,Manpower,8472.13,14975
+2025-04-01,Clean Water,Manpower,8225.52,14954
+2025-05-01,Clean Water,Manpower,8426.26,14869
+2025-06-01,Clean Water,Manpower,8311.35,14987
+2025-07-01,Clean Water,Manpower,7925.21,15061
+2025-08-01,Clean Water,Manpower,8112.99,15053
+2025-09-01,Clean Water,Manpower,8384.94,14886
+2025-10-01,Clean Water,Manpower,8396.53,15071
+2025-11-01,Clean Water,Manpower,8010.15,15127
+2025-12-01,Clean Water,Manpower,8441.54,14868
+2025-01-01,Clean Water,Maintenance,1133.99,14867
+2025-02-01,Clean Water,Maintenance,1511.91,14961
+2025-03-01,Clean Water,Maintenance,997.7,14975
+2025-04-01,Clean Water,Maintenance,1170.49,14954
+2025-05-01,Clean Water,Maintenance,1122.48,14869
+2025-06-01,Clean Water,Maintenance,1406.74,14987
+2025-07-01,Clean Water,Maintenance,1490.44,15061
+2025-08-01,Clean Water,Maintenance,994.82,15053
+2025-09-01,Clean Water,Maintenance,1167.58,14886
+2025-10-01,Clean Water,Maintenance,887.41,15071
+2025-11-01,Clean Water,Maintenance,1764.25,15127
+2025-12-01,Clean Water,Maintenance,803.99,14868
+2025-01-01,Demin Water,Clean Water Consumed,1508.05,14867
+2025-02-01,Demin Water,Clean Water Consumed,1460.61,14961
+2025-03-01,Demin Water,Clean Water Consumed,1479.82,14975
+2025-04-01,Demin Water,Clean Water Consumed,1369.28,14954
+2025-05-01,Demin Water,Clean Water Consumed,1294.86,14869
+2025-06-01,Demin Water,Clean Water Consumed,1212.02,14987
+2025-07-01,Demin Water,Clean Water Consumed,1288.42,15061
+2025-08-01,Demin Water,Clean Water Consumed,1076.45,15053
+2025-09-01,Demin Water,Clean Water Consumed,1351.24,14886
+2025-10-01,Demin Water,Clean Water Consumed,1515.23,15071
+2025-11-01,Demin Water,Clean Water Consumed,1348.78,15127
+2025-12-01,Demin Water,Clean Water Consumed,1584.42,14868
+2025-01-01,Demin Water,Chemicals,1946.47,14867
+2025-02-01,Demin Water,Chemicals,1871.65,14961
+2025-03-01,Demin Water,Chemicals,1821.69,14975
+2025-04-01,Demin Water,Chemicals,1758.91,14954
+2025-05-01,Demin Water,Chemicals,1920.65,14869
+2025-06-01,Demin Water,Chemicals,1829.57,14987
+2025-07-01,Demin Water,Chemicals,2023.66,15061
+2025-08-01,Demin Water,Chemicals,1585.3,15053
+2025-09-01,Demin Water,Chemicals,2222.13,14886
+2025-10-01,Demin Water,Chemicals,2113.82,15071
+2025-11-01,Demin Water,Chemicals,1672.93,15127
+2025-12-01,Demin Water,Chemicals,1987.13,14868
+2025-01-01,Demin Water,Electricity,26.64,14867
+2025-02-01,Demin Water,Electricity,26.43,14961
+2025-03-01,Demin Water,Electricity,24.91,14975
+2025-04-01,Demin Water,Electricity,28.41,14954
+2025-05-01,Demin Water,Electricity,28.19,14869
+2025-06-01,Demin Water,Electricity,27.03,14987
+2025-07-01,Demin Water,Electricity,29.15,15061
+2025-08-01,Demin Water,Electricity,22.78,15053
+2025-09-01,Demin Water,Electricity,29.61,14886
+2025-10-01,Demin Water,Electricity,29.06,15071
+2025-11-01,Demin Water,Electricity,24.96,15127
+2025-12-01,Demin Water,Electricity,25.55,14868
+2025-01-01,Demin Water,Manpower,467.55,14867
+2025-02-01,Demin Water,Manpower,447.94,14961
+2025-03-01,Demin Water,Manpower,470.67,14975
+2025-04-01,Demin Water,Manpower,456.97,14954
+2025-05-01,Demin Water,Manpower,468.13,14869
+2025-06-01,Demin Water,Manpower,461.74,14987
+2025-07-01,Demin Water,Manpower,440.29,15061
+2025-08-01,Demin Water,Manpower,450.72,15053
+2025-09-01,Demin Water,Manpower,465.83,14886
+2025-10-01,Demin Water,Manpower,466.47,15071
+2025-11-01,Demin Water,Manpower,445.01,15127
+2025-12-01,Demin Water,Manpower,468.97,14868
+2025-01-01,Demin Water,Maintenance,297.3,14867
+2025-02-01,Demin Water,Maintenance,327.56,14961
+2025-03-01,Demin Water,Maintenance,415.24,14975
+2025-04-01,Demin Water,Maintenance,381.56,14954
+2025-05-01,Demin Water,Maintenance,287.39,14869
+2025-06-01,Demin Water,Maintenance,442.69,14987
+2025-07-01,Demin Water,Maintenance,438.01,15061
+2025-08-01,Demin Water,Maintenance,424.33,15053
+2025-09-01,Demin Water,Maintenance,355.93,14886
+2025-10-01,Demin Water,Maintenance,433.31,15071
+2025-11-01,Demin Water,Maintenance,414.69,15127
+2025-12-01,Demin Water,Maintenance,387.67,14868
+2025-01-01,Reused Water,Chemicals,892.96,14867
+2025-02-01,Reused Water,Chemicals,781.93,14961
+2025-03-01,Reused Water,Chemicals,676.52,14975
+2025-04-01,Reused Water,Chemicals,635.06,14954
+2025-05-01,Reused Water,Chemicals,417.45,14869
+2025-06-01,Reused Water,Chemicals,353.26,14987
+2025-07-01,Reused Water,Chemicals,311.35,15061
+2025-08-01,Reused Water,Chemicals,317.53,15053
+2025-09-01,Reused Water,Chemicals,482.61,14886
+2025-10-01,Reused Water,Chemicals,616.13,15071
+2025-11-01,Reused Water,Chemicals,676.23,15127
+2025-12-01,Reused Water,Chemicals,735.58,14868
+2025-01-01,Reused Water,Electricity,793.8,14867
+2025-02-01,Reused Water,Electricity,724.75,14961
+2025-03-01,Reused Water,Electricity,651.38,14975
+2025-04-01,Reused Water,Electricity,534.04,14954
+2025-05-01,Reused Water,Electricity,413.64,14869
+2025-06-01,Reused Water,Electricity,310.39,14987
+2025-07-01,Reused Water,Electricity,298.66,15061
+2025-08-01,Reused Water,Electricity,321.58,15053
+2025-09-01,Reused Water,Electricity,391.63,14886
+2025-10-01,Reused Water,Electricity,507.78,15071
+2025-11-01,Reused Water,Electricity,586.12,15127
+2025-12-01,Reused Water,Electricity,707.44,14868
+2025-01-01,Reused Water,Manpower,467.55,14867
+2025-02-01,Reused Water,Manpower,447.94,14961
+2025-03-01,Reused Water,Manpower,470.67,14975
+2025-04-01,Reused Water,Manpower,456.97,14954
+2025-05-01,Reused Water,Manpower,468.13,14869
+2025-06-01,Reused Water,Manpower,461.74,14987
+2025-07-01,Reused Water,Manpower,440.29,15061
+2025-08-01,Reused Water,Manpower,450.72,15053
+2025-09-01,Reused Water,Manpower,465.83,14886
+2025-10-01,Reused Water,Manpower,466.47,15071
+2025-11-01,Reused Water,Manpower,445.01,15127
+2025-12-01,Reused Water,Manpower,468.97,14868
+2025-01-01,Reused Water,Maintenance,145.5,14867
+2025-02-01,Reused Water,Maintenance,96.48,14961
+2025-03-01,Reused Water,Maintenance,134.12,14975
+2025-04-01,Reused Water,Maintenance,103.04,14954
+2025-05-01,Reused Water,Maintenance,46.49,14869
+2025-06-01,Reused Water,Maintenance,117.48,14987
+2025-07-01,Reused Water,Maintenance,133.35,15061
+2025-08-01,Reused Water,Maintenance,93.78,15053
+2025-09-01,Reused Water,Maintenance,104.42,14886
+2025-10-01,Reused Water,Maintenance,68.07,15071
+2025-11-01,Reused Water,Maintenance,54.68,15127
+2025-12-01,Reused Water,Maintenance,51.29,14868

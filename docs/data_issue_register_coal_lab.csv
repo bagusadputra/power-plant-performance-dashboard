@@ -1,0 +1,147 @@
+File,Sheet,Cell,Sample_ID,Column,Issue,Clean_Value,Recovery
+coal_lab_analysis_2025.xlsx,Jan 2025,B10,AF-20250104,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-01-04,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jan 2025,C15,AF-20250108,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jan 2025,E16,AR-2025-003,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),3.39,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jan 2025,C17,AF-20250109,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jan 2025,F21,AF-20250112,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),28.11,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jan 2025,F32,AR-2025-008,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),31.36,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jan 2025,C35,AF-20250121,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jan 2025,B36,AF-20250122,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-01-22,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jan 2025,A38,AR-2025-003,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Jan 2025,C44,AR-2025-011,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jan 2025,D47,AF-20250129,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),42.6,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jan 2025,B48,AR-2025-013,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-01-30,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Feb 2025,B20,AF-20250210,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-02-10,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Feb 2025,F20,AF-20250210,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),30.62,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Feb 2025,C21,AR-2025-019,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Feb 2025,C24,AR-2025-020,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Feb 2025,B25,AF-20250213,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-02-13,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Feb 2025,G25,AF-20250213,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),25.1,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Feb 2025,E25,AF-20250213,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),3.0,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Feb 2025,C38,AF-20250222,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Feb 2025,A40,AF-20250201,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Feb 2025,B42,AF-20250224,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-02-24,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Feb 2025,E43,AR-2025-026,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.41,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Feb 2025,C43,AR-2025-026,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mar 2025,D6,AR-2025-028,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),40.9,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Mar 2025,C11,AR-2025-030,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mar 2025,B16,AF-20250307,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-03-07,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Mar 2025,C16,AF-20250307,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mar 2025,F19,AF-20250309,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),28.9,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Mar 2025,D20,AF-20250310,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),41.1,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Mar 2025,G25,AF-20250314,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),25.41,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Mar 2025,B26,AF-20250315,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-03-15,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Mar 2025,C27,AF-20250316,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mar 2025,A40,AF-20250314,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Mar 2025,C41,AF-20250325,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mar 2025,B47,AF-20250329,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-03-29,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Apr 2025,I8,AR-2025-042,Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),41.02,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Apr 2025,C9,AF-20250402,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Apr 2025,G11,AF-20250404,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),25.01,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Apr 2025,C12,AR-2025-043,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Apr 2025,B13,AF-20250405,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-04-05,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Apr 2025,G14,AF-20250406,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),24.46,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Apr 2025,C21,AR-2025-046,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Apr 2025,G41,AF-20250424,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),24.52,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Apr 2025,B42,AF-20250425,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-04-25,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Apr 2025,C45,AF-20250427,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Apr 2025,A49,AF-20250422,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Apr 2025,B50,AF-20250430,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-04-30,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Mei 2025,C10,AF-20250503,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mei 2025,D11,AR-2025-057,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),38.9,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Mei 2025,C11,AR-2025-057,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mei 2025,B29,AF-20250516,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-05-16,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Mei 2025,A31,AF-20250514,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Mei 2025,C33,AF-20250518,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mei 2025,B34,AR-2025-064,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-05-19,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Mei 2025,C35,AF-20250519,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mei 2025,C40,AR-2025-066,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Mei 2025,G45,AF-20250526,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),24.99,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Mei 2025,B46,AF-20250527,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-05-27,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Mei 2025,E49,AF-20250529,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.67,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Mei 2025,F51,AF-20250530,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),32.01,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jun 2025,F12,AF-20250605,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),30.12,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jun 2025,C13,AR-2025-072,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jun 2025,H24,AF-20250613,Total Sulfur (% ar),Angka tersimpan sebagai teks (koma desimal),0.18,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jun 2025,G31,AF-20250618,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),25.81,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jun 2025,B34,AF-20250620,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-06-20,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jun 2025,C34,AF-20250620,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jun 2025,C39,AF-20250624,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jun 2025,B44,AF-20250627,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-06-27,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jun 2025,G45,AR-2025-082,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),25.98,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jun 2025,B47,AF-20250629,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-06-29,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jun 2025,C47,AF-20250629,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jun 2025,A50,AF-20250619,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Jul 2025,D15,AR-2025-087,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),37.0,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jul 2025,C16,AF-20250707,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jul 2025,I22,AR-2025-089,Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),42.0,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jul 2025,H25,AR-2025-090,Total Sulfur (% ar),Angka tersimpan sebagai teks (koma desimal),0.15,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jul 2025,C26,AF-20250714,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jul 2025,B33,AF-20250719,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-07-19,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jul 2025,B35,AR-2025-093,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-07-21,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jul 2025,D37,AF-20250722,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),39.1,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Jul 2025,C44,AF-20250727,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jul 2025,B49,AF-20250730,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-07-30,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Jul 2025,C49,AF-20250730,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Jul 2025,A51,AF-20250706,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Agu 2025,D9,AR-2025-099,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),37.0,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Agu 2025,C9,AR-2025-099,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Agu 2025,B10,AF-20250803,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-08-03,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Agu 2025,E16,AF-20250808,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.19,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Agu 2025,C17,AF-20250809,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Agu 2025,B19,AF-20250810,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-08-10,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Agu 2025,D22,AF-20250813,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),37.9,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Agu 2025,A27,AR-2025-102,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Agu 2025,C28,AF-20250816,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Agu 2025,C37,AF-20250822,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Agu 2025,B43,AF-20250826,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-08-26,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Agu 2025,E45,AR-2025-109,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.94,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Sep 2025,D6,AF-20250901,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),40.0,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Sep 2025,E11,AF-20250904,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.74,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Sep 2025,A19,AR-2025-114,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Sep 2025,C22,AF-20250911,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Sep 2025,G24,AF-20250912,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),26.26,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Sep 2025,C30,AF-20250916,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Sep 2025,C33,AF-20250918,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Sep 2025,B39,AF-20250922,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-09-22,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Sep 2025,B40,AF-20250923,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-09-23,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Sep 2025,C43,AF-20250925,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Sep 2025,B50,AR-2025-125,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-09-30,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Sep 2025,D51,AF-20250930,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),39.0,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Okt 2025,E7,AR-2025-126,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.55,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Okt 2025,D7,AR-2025-126,Total Moisture (% ar),Angka tersimpan sebagai teks (koma desimal),38.0,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Okt 2025,B9,AF-20251003,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-10-03,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Okt 2025,C12,AF-20251005,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Okt 2025,B19,AF-20251010,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-10-10,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Okt 2025,C30,AF-20251017,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Okt 2025,B37,AF-20251022,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-10-22,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Okt 2025,G37,AF-20251022,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),25.84,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Okt 2025,A41,AR-2025-134,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Okt 2025,C42,AR-2025-137,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Okt 2025,E48,AR-2025-139,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.73,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Okt 2025,C48,AR-2025-139,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Nov 2025,F8,AF-20251102,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),30.21,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Nov 2025,C8,AF-20251102,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Nov 2025,I18,AF-20251109,Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),39.16,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Nov 2025,C20,AF-20251110,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Nov 2025,B27,AR-2025-146,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-11-16,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Nov 2025,B32,AF-20251118,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-11-18,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Nov 2025,C33,AF-20251119,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Nov 2025,C37,AF-20251122,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Nov 2025,A41,AF-20251113,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Nov 2025,F44,AF-20251125,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),30.41,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Nov 2025,B45,AF-20251126,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-11-26,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Nov 2025,F48,AF-20251128,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),31.08,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Des 2025,B7,AF-20251202,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-12-02,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Des 2025,G9,AF-20251203,Fixed Carbon (% ar),Angka tersimpan sebagai teks (koma desimal),24.21,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Des 2025,C21,AF-20251211,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Des 2025,C24,AF-20251213,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Des 2025,B28,AR-2025-162,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-12-16,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Des 2025,H29,AF-20251216,Total Sulfur (% ar),Angka tersimpan sebagai teks (koma desimal),0.13,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Des 2025,C31,AF-20251217,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Des 2025,C36,AR-2025-165,Sample Type,Penulisan Sample Type tidak konsisten,As Received,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Des 2025,C37,AF-20251221,Sample Type,Penulisan Sample Type tidak konsisten,As Fired,"Replace Values ke ""As Received"" / ""As Fired"""
+coal_lab_analysis_2025.xlsx,Des 2025,E38,AF-20251222,Ash (% ar),Angka tersimpan sebagai teks (koma desimal),4.35,Ganti koma dengan titik / Change Type Using Locale Indonesian
+coal_lab_analysis_2025.xlsx,Des 2025,A39,AR-2025-156,(seluruh baris),Baris ganda (salinan persis),,Hapus duplikat
+coal_lab_analysis_2025.xlsx,Des 2025,B42,AF-20251224,Sample Date,Tanggal tersimpan sebagai teks (dd-mm-yyyy),2025-12-24,Change Type Using Locale Indonesian ke Date
+coal_lab_analysis_2025.xlsx,Des 2025,F53,AF-20251231,Volatile Matter (% ar),Angka tersimpan sebagai teks (koma desimal),29.35,Ganti koma dengan titik / Change Type Using Locale Indonesian

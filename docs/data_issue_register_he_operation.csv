@@ -1,0 +1,185 @@
+File,Sheet,Cell,Context,Item,Issue,Clean_Value
+he_operation_2025.xlsx,Jan 2025,K7,2025-01-01 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,M7,2025-01-01 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,N7,2025-01-01 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,P7,2025-01-01 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,E8,2025-01-02 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,Jan 2025,K8,2025-01-02 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,M8,2025-01-02 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,K9,2025-01-03 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,M9,2025-01-03 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,N9,2025-01-03 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,P9,2025-01-03 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,B10,2025-01-04 BD-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,Jan 2025,K10,2025-01-04 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,M10,2025-01-04 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,N10,2025-01-04 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,P10,2025-01-04 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,N16,2025-01-10 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,P16,2025-01-10 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,N19,2025-01-13 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,P19,2025-01-13 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,E21,2025-01-15 BD-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,G21,2025-01-15 BD-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,E22,2025-01-16 BD-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,G22,2025-01-16 BD-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,E23,2025-01-17 BD-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,G23,2025-01-17 BD-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,N23,2025-01-17 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,P23,2025-01-17 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jan 2025,B34,2025-01-28 BD-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),14.5
+he_operation_2025.xlsx,Feb 2025,E10,2025-02-04 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,Feb 2025,N10,2025-02-04 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Feb 2025,P10,2025-02-04 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Feb 2025,B17,2025-02-11 BD-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,Feb 2025,E34,2025-02-28 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),14.5
+he_operation_2025.xlsx,Mar 2025,N13,2025-03-07 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Mar 2025,P13,2025-03-07 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Mar 2025,H16,2025-03-10 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),10.5
+he_operation_2025.xlsx,Mar 2025,E17,2025-03-11 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),7.5
+he_operation_2025.xlsx,Mar 2025,H30,2025-03-24 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),13.5
+he_operation_2025.xlsx,Mar 2025,N37,2025-03-31 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Mar 2025,P37,2025-03-31 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,B10,2025-04-04 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,D10,2025-04-04 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,B11,2025-04-05 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,D11,2025-04-05 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,N13,2025-04-07 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,P13,2025-04-07 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,K15,2025-04-09 WL-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,Apr 2025,N18,2025-04-12 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,P18,2025-04-12 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,E21,2025-04-15 BD-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,G21,2025-04-15 BD-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,N24,2025-04-18 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,P24,2025-04-18 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,N26,2025-04-20 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,P26,2025-04-20 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Apr 2025,H31,2025-04-25 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,Apr 2025,H33,2025-04-27 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,May 2025,B7,2025-05-01 BD-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),15.5
+he_operation_2025.xlsx,May 2025,N16,2025-05-10 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,P16,2025-05-10 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,B26,2025-05-20 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,D26,2025-05-20 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,H26,2025-05-20 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),14.5
+he_operation_2025.xlsx,May 2025,B27,2025-05-21 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,D27,2025-05-21 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,B28,2025-05-22 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,D28,2025-05-22 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,B29,2025-05-23 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,D29,2025-05-23 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,May 2025,E31,2025-05-25 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),11.5
+he_operation_2025.xlsx,Jun 2025,N12,2025-06-06 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jun 2025,P12,2025-06-06 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jun 2025,E22,2025-06-16 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),14.5
+he_operation_2025.xlsx,Jun 2025,H23,2025-06-17 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),14.5
+he_operation_2025.xlsx,Jun 2025,N27,2025-06-21 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jun 2025,P27,2025-06-21 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jun 2025,N32,2025-06-26 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jun 2025,P32,2025-06-26 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jun 2025,H33,2025-06-27 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),15.5
+he_operation_2025.xlsx,Jun 2025,N33,2025-06-27 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jun 2025,P33,2025-06-27 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,B13,2025-07-07 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,D13,2025-07-07 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,B14,2025-07-08 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,D14,2025-07-08 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,B15,2025-07-09 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,D15,2025-07-09 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,B16,2025-07-10 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,D16,2025-07-10 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,N17,2025-07-11 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,P17,2025-07-11 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,B20,2025-07-14 BD-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),7.5
+he_operation_2025.xlsx,Jul 2025,H25,2025-07-19 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),16.5
+he_operation_2025.xlsx,Jul 2025,N29,2025-07-23 EX-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),7.5
+he_operation_2025.xlsx,Jul 2025,N35,2025-07-29 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Jul 2025,P35,2025-07-29 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,N9,2025-08-03 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,P9,2025-08-03 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,K12,2025-08-06 WL-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),9.5
+he_operation_2025.xlsx,Aug 2025,H15,2025-08-09 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),10.5
+he_operation_2025.xlsx,Aug 2025,N20,2025-08-14 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,P20,2025-08-14 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,N21,2025-08-15 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,P21,2025-08-15 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,N27,2025-08-21 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,P27,2025-08-21 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,N28,2025-08-22 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,P28,2025-08-22 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,N30,2025-08-24 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,P30,2025-08-24 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,B32,2025-08-26 BD-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),14.5
+he_operation_2025.xlsx,Aug 2025,H36,2025-08-30 WL-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Aug 2025,J36,2025-08-30 WL-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,O8,2025-09-02 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,P8,2025-09-02 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,O9,2025-09-03 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,P9,2025-09-03 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,F11,2025-09-05 BD-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,G11,2025-09-05 BD-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,O12,2025-09-06 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,P12,2025-09-06 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,O23,2025-09-17 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,P23,2025-09-17 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,L27,2025-09-21 WL-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),17.5
+he_operation_2025.xlsx,Sep 2025,O28,2025-09-22 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,P28,2025-09-22 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Sep 2025,I29,2025-09-23 WL-01,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),15.5
+he_operation_2025.xlsx,Sep 2025,F30,2025-09-24 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),13.5
+he_operation_2025.xlsx,Oct 2025,E8,2025-10-02 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),14.5
+he_operation_2025.xlsx,Oct 2025,E9,2025-10-03 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),15.5
+he_operation_2025.xlsx,Oct 2025,K9,2025-10-03 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,M9,2025-10-03 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,K10,2025-10-04 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,M10,2025-10-04 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,N14,2025-10-08 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,P14,2025-10-08 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,N15,2025-10-09 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,P15,2025-10-09 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,E18,2025-10-12 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),13.5
+he_operation_2025.xlsx,Oct 2025,N21,2025-10-15 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,P21,2025-10-15 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,N29,2025-10-23 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,P29,2025-10-23 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,N30,2025-10-24 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,P30,2025-10-24 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,N32,2025-10-26 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Oct 2025,P32,2025-10-26 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,B17,2025-11-11 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,D17,2025-11-11 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,B18,2025-11-12 BD-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,D18,2025-11-12 BD-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,C20,2025-11-14 BD-01,Breakdown Hours (h),Angka tersimpan sebagai teks (koma desimal),4.5
+he_operation_2025.xlsx,Nov 2025,N28,2025-11-22 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,P28,2025-11-22 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,E30,2025-11-24 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),16.5
+he_operation_2025.xlsx,Nov 2025,N30,2025-11-24 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,P30,2025-11-24 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,K31,2025-11-25 WL-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),13.5
+he_operation_2025.xlsx,Nov 2025,N31,2025-11-25 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,P31,2025-11-25 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,N34,2025-11-28 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,P34,2025-11-28 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,N36,2025-11-30 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Nov 2025,P36,2025-11-30 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,N7,2025-12-01 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,P7,2025-12-01 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,H12,2025-12-06 WL-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,J12,2025-12-06 WL-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,N13,2025-12-07 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,P13,2025-12-07 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,E15,2025-12-09 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),17.5
+he_operation_2025.xlsx,Dec 2025,E18,2025-12-12 BD-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),15.5
+he_operation_2025.xlsx,Dec 2025,N22,2025-12-16 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,P22,2025-12-16 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,K24,2025-12-18 WL-02,Working Hours (h),Angka tersimpan sebagai teks (koma desimal),12.5
+he_operation_2025.xlsx,Dec 2025,N26,2025-12-20 EX-01,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,P26,2025-12-20 EX-01,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,K27,2025-12-21 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,M27,2025-12-21 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,K28,2025-12-22 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,M28,2025-12-22 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,K29,2025-12-23 WL-02,Working Hours (h),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
+he_operation_2025.xlsx,Dec 2025,M29,2025-12-23 WL-02,Fuel Consumption (L),"Alat tidak jalan seharian ditulis '-' (teks), bukan 0",0.0
